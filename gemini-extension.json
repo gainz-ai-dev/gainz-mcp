@@ -1,0 +1,9 @@
+{
+  "name": "gainz",
+  "version": "1.0.0",
+  "mcpServers": {
+    "gainz": {
+      "httpUrl": "https://api.gainz.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "gainz",
+  "version": "1.0.0",
+  "description": "Plan your next workout, save meal ideas and review what you logged in Gainz.",
+  "author": {
+    "name": "Optimum Fitness AI Limited",
+    "email": "support@gainz.ai",
+    "url": "https://www.gainz.ai"
+  },
+  "homepage": "https://www.gainz.ai/help/connected-apps",
+  "keywords": [
+    "fitness",
+    "training",
+    "workouts",
+    "food diary"
+  ],
+  "mcpServers": {
+    "gainz": {
+      "type": "http",
+      "url": "https://api.gainz.ai/mcp"
+    }
+  },
+  "privacyPolicyUrl": "https://www.gainz.ai/privacy-policy",
+  "icon": "./.claude-plugin/icon.png"
+}

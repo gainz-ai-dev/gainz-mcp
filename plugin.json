@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gainz",
+  "version": "1.0.0",
+  "description": "Plan your next workout, save meal ideas and review what you logged in Gainz.",
+  "author": {
+    "name": "Optimum Fitness AI Limited",
+    "email": "support@gainz.ai",
+    "url": "https://www.gainz.ai"
+  },
+  "homepage": "https://www.gainz.ai/help/connected-apps",
+  "keywords": [
+    "fitness",
+    "training",
+    "workouts",
+    "food diary"
+  ]
+}
